@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+langchain
+streamlit
+transformers
+torch
+pypdf

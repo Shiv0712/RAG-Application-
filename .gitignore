@@ -1,0 +1,29 @@
+# Virtual environment
+project2/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# Data (if sensitive)
+# data/raw/
+# data/processed/
+
+# Embeddings (large files)
+embeddings/
+
+# Temporary files
+temp.pdf
